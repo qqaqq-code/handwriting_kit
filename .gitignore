@@ -1,0 +1,37 @@
+# Keep photos, handwriting data and generated documents local.
+*.[pP][dD][fF]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[wW][eE][bB][pP]
+*.heic
+*.bmp
+*.tif
+*.tiff
+*.npz
+*.npy
+*.zip
+job.json
+frequency.json
+report.json
+/example/
+/job/
+/jobs/
+/output/
+/inputs/
+!/docs/demo.png
+!/docs/proof.png
+
+# Python and local settings
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
